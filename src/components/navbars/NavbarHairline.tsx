@@ -33,7 +33,7 @@ const DEFAULT_ITEMS: NavItem[] = [
 ];
 
 const NavbarHairline = ({
-  brand = "Northlane",
+  brand = "made by Destiny",
   logoSrc,
   logoIcon: LogoIcon = Sparkle,
   navItems = DEFAULT_ITEMS,

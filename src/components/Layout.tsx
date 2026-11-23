@@ -8,7 +8,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="glass" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarHairline
-          brand="Brand"
+          brand="made by Destiny"
           logoIcon={Sparkle}
           navItems={[
             {
@@ -39,7 +39,7 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterQuietColumns
-          brand="Brand"
+          brand="made by Destiny"
           brandIcon={Sparkle}
           description="A Lisbon studio that builds and runs automation, so your team can focus on the work that matters."
           columns={[
@@ -86,7 +86,7 @@ export default function Layout() {
               ]
             }
           ]}
-          copyright="© 2026 Brand, Lisbon"
+          copyright="© 2026 made by Destiny"
         />
       </footer>
     </div>
