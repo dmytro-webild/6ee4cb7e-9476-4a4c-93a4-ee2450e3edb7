@@ -21,11 +21,11 @@ const DEFAULT_COLUMNS: Column[] = [
 ];
 
 const FooterQuietColumns = ({
-  brand = "Switchyard",
+  brand = "made by Destiny",
   brandIcon: BrandIcon = Workflow,
   description = "A Lisbon studio that builds and runs automation, so your team can focus on the work that matters.",
   columns = DEFAULT_COLUMNS,
-  copyright = "© 2026 Switchyard, Lisbon",
+  copyright = "© 2026 made by Destiny",
   className,
 }: FooterQuietColumnsProps) => (
   <section aria-label="Footer" className={cn("relative pt-[var(--section-space)] pb-[var(--gutter)] text-foreground", className)}>

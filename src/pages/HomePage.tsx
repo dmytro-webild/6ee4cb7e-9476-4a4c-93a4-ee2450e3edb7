@@ -17,7 +17,7 @@ export default function HomePage() {
       />
 
       <LoaderStrandRing
-        brand="Brand"
+        brand="made by Destiny"
         introDelay={1.4}
       />
 
@@ -233,7 +233,7 @@ export default function HomePage() {
               icon: Truck
             },
             {
-              quote: "Working with Brand got our platform online fast without technical headaches. Our visitors compliment the clean dark theme and speed every week.",
+              quote: "Working with made by Destiny got our platform online fast without technical headaches. Our visitors compliment the clean dark theme and speed every week.",
               name: "Jessica Webb",
               role: "Owner",
               company: "Webb Studio",
@@ -302,7 +302,7 @@ export default function HomePage() {
           placeholders={{
             firstName: "Alex",
             lastName: "Morgan",
-            email: "hello@brand.com",
+            email: "hello@madebydestiny.com",
             company: "Company Inc.",
             message: "Describe your business goals and key features needed."
           }}

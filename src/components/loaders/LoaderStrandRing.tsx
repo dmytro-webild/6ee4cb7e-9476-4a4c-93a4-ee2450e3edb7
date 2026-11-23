@@ -56,7 +56,7 @@ const RingCount = ({ brand, fillEnd }: { brand: string; fillEnd: number }) => {
   );
 };
 
-export default function LoaderStrandRing({ brand = "Switchyard", introDelay = 1.4, onComplete }: LoaderStrandRingProps) {
+export default function LoaderStrandRing({ brand = "made by Destiny", introDelay = 1.4, onComplete }: LoaderStrandRingProps) {
   const reduce = useReducedMotion();
   const [playing] = useState(() => {
     if (typeof window === "undefined" || introSignal.isRevealed()) return false;
