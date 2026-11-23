@@ -84,23 +84,6 @@ export default function Layout() {
                   href: "#"
                 }
               ]
-            },
-            {
-              title: "Social",
-              items: [
-                {
-                  label: "LinkedIn",
-                  href: "#"
-                },
-                {
-                  label: "GitHub",
-                  href: "#"
-                },
-                {
-                  label: "Instagram",
-                  href: "#"
-                }
-              ]
             }
           ]}
           copyright="© 2026 Brand, Lisbon"

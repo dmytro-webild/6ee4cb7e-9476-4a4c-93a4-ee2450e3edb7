@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #c8f25c;
-  --primary-cta-text: #0a0c06;
-  --secondary-cta: #171716;
+  --primary-cta: #10a37f;
+  --primary-cta-text: #ffffff;
+  --secondary-cta: #1c1c1c;
   --secondary-cta-text: #f3f4f1;
-  --background-accent: #c8f25c;
+  --background-accent: #10a37f;
 
   --background: #0b0b0b;
   --foreground: #f3f4f1;
-  --card: #121211;
+  --card: #141414;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,19 +25,19 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #141413;
-  --muted-foreground: #a0a49d;
+  --muted: #181818;
+  --muted-foreground: #9a9a9a;
   --accent: var(--background-accent);
-  --accent-foreground: #0a0c06;
-  --deep: #040404;
+  --accent-foreground: #ffffff;
+  --deep: #050505;
   --deep-foreground: #f3f4f1;
   --destructive: #ff6b6b;
   --destructive-foreground: #050605;
-  --border: #212221;
-  --input: #212221;
+  --border: #262626;
+  --input: #262626;
   --ring: var(--primary-cta);
 
-  --strand-tint: #3fc4e0;
+  --strand-tint: #10a37f;
 
   --font-heading: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;

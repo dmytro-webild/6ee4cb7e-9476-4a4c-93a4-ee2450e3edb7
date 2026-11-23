@@ -18,7 +18,6 @@ type FooterQuietColumnsProps = {
 const DEFAULT_COLUMNS: Column[] = [
   { title: "Studio", items: [{ label: "Services", href: "#services" }, { label: "Process", href: "#process" }, { label: "Pricing", href: "#pricing" }, { label: "FAQ", href: "#faq" }] },
   { title: "Company", items: [{ label: "About", href: "#about" }, { label: "Journal", href: "#blog" }, { label: "Contact", href: "#contact" }, { label: "Privacy", href: "#" }] },
-  { title: "Social", items: [{ label: "LinkedIn", href: "#" }, { label: "GitHub", href: "#" }, { label: "Instagram", href: "#" }] },
 ];
 
 const FooterQuietColumns = ({
