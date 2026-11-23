@@ -9,11 +9,11 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #10a37f;
-  --primary-cta-text: #ffffff;
+  --primary-cta: #d4af37;
+  --primary-cta-text: #0b0b0b;
   --secondary-cta: #1c1c1c;
   --secondary-cta-text: #f3f4f1;
-  --background-accent: #10a37f;
+  --background-accent: #d4af37;
 
   --background: #0b0b0b;
   --foreground: #f3f4f1;
@@ -37,7 +37,7 @@
   --input: #262626;
   --ring: var(--primary-cta);
 
-  --strand-tint: #10a37f;
+  --strand-tint: #e5b84b;
 
   --font-heading: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
