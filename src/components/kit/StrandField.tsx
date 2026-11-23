@@ -176,7 +176,7 @@ void main() {
 
 const rgb = (value: string, fallback: string): [number, number, number] => {
   const ctx = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
-  if (!ctx) return [0.78, 0.95, 0.36];
+  if (!ctx) return [0.83, 0.68, 0.21];
   ctx.fillStyle = fallback;
   ctx.fillStyle = value || fallback;
   ctx.fillRect(0, 0, 1, 1);
@@ -382,8 +382,8 @@ export default function StrandField({ className = "" }: { className?: string }) 
       const lime = style.getPropertyValue("--primary").trim() || style.getPropertyValue("--accent").trim();
       const tint = style.getPropertyValue("--strand-tint").trim();
       const [r, g, b] = rgb(style.getPropertyValue("--background").trim(), "rgb(12 13 12)");
-      colors.a = rgb(lime, "rgb(200 242 92)");
-      colors.b = rgb(tint || lime, "rgb(63 196 224)");
+      colors.a = rgb(lime, "rgb(212 175 55)");
+      colors.b = rgb(tint || lime, "rgb(229 184 75)");
       colors.light = 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.5 ? 1 : 0;
     };
     readColors();
