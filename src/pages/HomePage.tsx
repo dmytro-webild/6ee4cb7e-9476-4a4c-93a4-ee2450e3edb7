@@ -1,13 +1,13 @@
 import HeroBadgeCentered from "@/components/sections/hero/HeroBadgeCentered";
 import FeaturesStackedGlass from "@/components/sections/features/FeaturesStackedGlass";
-import GalleryGlassScroll from "@/components/sections/gallery/GalleryGlassScroll";
+import ParticleBento from "@/components/showcase/ParticleBento";
 import PricingHairlineCards from "@/components/sections/pricing/PricingHairlineCards";
 import TestimonialLogoCarousel from "@/components/sections/testimonial/TestimonialLogoCarousel";
 import FaqCardGrid from "@/components/sections/faq/FaqCardGrid";
 import ContactFormGlassPhoto from "@/components/sections/contact/ContactFormGlassPhoto";
 import StrandField from "@/components/kit/StrandField";
 import LoaderStrandRing from "@/components/loaders/LoaderStrandRing";
-import { Briefcase, Building2, Code2, Layers, Palette, Search, Server, Smartphone, Truck } from "lucide-react";
+import { Briefcase, Building2, Layers, Truck } from "lucide-react";
 
 export default function HomePage() {
   return (
@@ -76,7 +76,50 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="services" data-webild-section="FeaturesStackedGlass" data-webild-section-id="FeaturesStackedGlass-1" data-section="services" data-scene>
+      <div id="services" data-webild-section="ParticleBento" data-webild-section-id="ParticleBento-1" data-section="services">
+        <ParticleBento
+          tag="Launch services"
+          title="Everything needed"
+          titleMuted="for your launch."
+          primaryButton={{
+            text: "Start building",
+            href: "#contact"
+          }}
+          secondaryButton={{
+            text: "See pricing",
+            href: "#pricing"
+          }}
+          items={[
+            {
+              title: "Web development",
+              description: "Clean, fast-loading code built to perform across all modern web browsers.",
+              shape: "code"
+            },
+            {
+              title: "UI and UX design",
+              description: "Intuitive site layouts tailored to match your brand style and identity.",
+              shape: "pen"
+            },
+            {
+              title: "SEO optimization",
+              description: "Search-engine metadata setup helping local customers find your site quickly.",
+              shape: "chart"
+            },
+            {
+              title: "Domain and hosting",
+              description: "Connecting your custom domain address with fast and secure cloud hosting.",
+              shape: "globe"
+            },
+            {
+              title: "Mobile responsiveness",
+              description: "Adaptive site layouts that display crisp typography on phones and tablets.",
+              shape: "screen"
+            }
+          ]}
+        />
+      </div>
+
+      <div id="product" data-webild-section="FeaturesStackedGlass" data-webild-section-id="FeaturesStackedGlass-1" data-section="product" data-scene>
         <FeaturesStackedGlass
           tag="How we build"
           title="Five steps from discovery"
@@ -89,7 +132,7 @@ export default function HomePage() {
               imageAlt: "Tattooed hand drawing art work",
               button: {
                 text: "View services",
-                href: "#product"
+                href: "#services"
               }
             },
             {
@@ -99,7 +142,7 @@ export default function HomePage() {
               imageAlt: "Calculator with coins on table",
               button: {
                 text: "View services",
-                href: "#product"
+                href: "#services"
               }
             },
             {
@@ -111,51 +154,6 @@ export default function HomePage() {
                 text: "See pricing",
                 href: "#pricing"
               }
-            }
-          ]}
-        />
-      </div>
-
-      <div id="product" data-webild-section="GalleryGlassScroll" data-webild-section-id="GalleryGlassScroll-1" data-section="product" data-scene>
-        <GalleryGlassScroll
-          tag="Launch services"
-          title="Everything needed"
-          titleMuted="for your launch."
-          items={[
-            {
-              icon: Code2,
-              title: "Web development",
-              description: "Clean, fast-loading code built to perform across all modern web browsers.",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-focused-programer-writing-code-looking-multiple-computer-screens-displaying-programming-language-algorithm-software-developer-coding-while-colleagues-doing-teamwork-background_482257-43996.jpg",
-              imageAlt: "Portrait of focused programer writing code looking at multiple computer screens displaying programming language algorith"
-            },
-            {
-              icon: Palette,
-              title: "UI and UX design",
-              description: "Intuitive site layouts tailored to match your brand style and identity.",
-              imageSrc: "https://img.b2bpic.net/free-photo/scenery-designers-work_23-2149741797.jpg",
-              imageAlt: "Scenery designers at work"
-            },
-            {
-              icon: Search,
-              title: "SEO optimization",
-              description: "Search-engine metadata setup helping local customers find your site quickly.",
-              imageSrc: "photo://hands working on laptop displaying analytics diagram",
-              imageAlt: "Hands working on a laptop with a diagram on it"
-            },
-            {
-              icon: Server,
-              title: "Domain and hosting",
-              description: "Connecting your custom domain address with fast and secure cloud hosting.",
-              imageSrc: "photo://data center administrator using laptop in server room",
-              imageAlt: "Data center admin using isolated screen laptop to automate anomaly detection server farm worker"
-            },
-            {
-              icon: Smartphone,
-              title: "Mobile responsiveness",
-              description: "Adaptive site layouts that display crisp typography on phones and tablets.",
-              imageSrc: "photo://person using smartphone with modern app interface outdoors",
-              imageAlt: "Young woman with smartphone template in nature"
             }
           ]}
         />
