@@ -24,14 +24,14 @@ type HeroBadgeCenteredProps = {
 };
 
 const DEFAULT_IMAGES: HeroImage[] = [
-  { imageSrc: "photo://laptop displaying data analytics dashboard on desk", imageAlt: "Product screen on a laptop" },
-  { imageSrc: "photo://modern computer screen showing responsive web design layout", imageAlt: "Website page on a display" },
-  { imageSrc: "photo://computer and keyboard on a wooden table at night", imageAlt: "App screens side by side" },
-  { imageSrc: "photo://young professional holding smartphone at desk in home office", imageAlt: "Dashboard on a screen" },
-  { imageSrc: "photo://architectural workplace with 3d model and building layout on table", imageAlt: "Product page in a browser" },
-  { imageSrc: "photo://man working late at night on desktop computer in modern office", imageAlt: "Project screens on a desk" },
-  { imageSrc: "photo://creator in studio reviewing computer keyboard and digital audio gear", imageAlt: "Website layout in close up" },
-  { imageSrc: "photo://software developer working with code terminal on computer screen", imageAlt: "Brand pages on a screen" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/business-person-hand-holding-financial-statistics-displayed-t_1150-772.jpg", imageAlt: "Business person hand holding financial statistics displayed on t" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/debugging-software-programming-language-displayed-computer-display_482257-123007.jpg", imageAlt: "Debugging software programming language displayed on computer display" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/wood-desk-with-laptop-chair_23-2148267479.jpg", imageAlt: "Wood desk with laptop and chair" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/close-up-mature-unshaven-male-manager-glasses-shirt-sitting-office-working-laptop-computer_176420-7912.jpg", imageAlt: "Close up of mature unshaven male manager in glasses and shirt sitting in office, working on laptop computer" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/close-up-drafts-rulers_23-2147785544.jpg", imageAlt: "Close-up drafts and rulers" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/working-dark-room_1098-12825.jpg", imageAlt: "Working in dark room" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/digital-mixer-recording-studio-with-computer-recording-sounds-music_169016-3815.jpg", imageAlt: "Digital mixer in a recording Studio , with a computer for recording sounds and music." },
+  { imageSrc: "https://img.b2bpic.net/free-photo/programmers-questioning-source-cyber-attacks-system-security-coverage-software-technician-triangulates-hacker-location-by-updating-safety-script-codes-data-processor-sequencer_482257-40508.jpg", imageAlt: "Programmers questioning source of cyber attacks and system security coverage. Software technician triangulates hacker lo" },
 ];
 
 const HeroBadgeCentered = ({
