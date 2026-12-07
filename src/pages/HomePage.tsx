@@ -41,35 +41,35 @@ export default function HomePage() {
           }}
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/economical-research_1098-15688.jpg",
+              imageSrc: "photo://financial chart research on desk",
               imageAlt: "Economical research"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/design-html-web-design-template-concept_53876-120438.jpg",
+              imageSrc: "photo://web design wireframe template on laptop screen",
               imageAlt: "Design HTML Web Design Template Concept"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-beautiful-woman-desk_23-2148481601.jpg",
+              imageSrc: "photo://professional woman working at office desk",
               imageAlt: "Front view of beautiful woman at desk"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/unrecognizable-elegant-woman-sitting-table-work-using-smartphone_1098-17778.jpg",
+              imageSrc: "photo://business woman using smartphone at work",
               imageAlt: "Unrecognizable elegant woman sitting at table at work and using smartphone"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/business-notes-concept-with-wooden-blocks-pen-sage-color-table-high-angle-view_176474-10404.jpg",
+              imageSrc: "photo://business workspace with notebook and pen",
               imageAlt: "Business notes concept with wooden blocks, pen on sage color table high angle view."
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/virtual-love-handsome-cute-guy-suit-with-wine-distance-computer-date-looking-screen_140725-162534.jpg",
+              imageSrc: "photo://developer working on computer screen",
               imageAlt: "Virtual love handsome cute guy in suit with wine on a distance computer date looking at screen"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/smiling-man-talking-his-mobile-device_482257-92825.jpg",
+              imageSrc: "photo://smiling businessman taking call at desk",
               imageAlt: "Smiling man talking on his mobile device"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-manager-using-laptop-supervising-team-server-hub_482257-89695.jpg",
+              imageSrc: "photo://tech team manager with laptop in office",
               imageAlt: "Portrait of smiling manager using laptop supervising team in server hub"
             }
           ]}
@@ -128,8 +128,8 @@ export default function HomePage() {
             {
               title: "1. Discovery and vision",
               description: "We map your goals, audience, and functional requirements to define a high-converting digital blueprint.",
-              imageSrc: "https://img.b2bpic.net/free-photo/tattooed-hand-drawing-art-work_53876-31701.jpg",
-              imageAlt: "Tattooed hand drawing art work",
+              imageSrc: "photo://designer drawing web design wireframe blueprint",
+              imageAlt: "Designer drawing layout blueprint",
               button: {
                 text: "View services",
                 href: "#services"
@@ -138,8 +138,8 @@ export default function HomePage() {
             {
               title: "2. Design and layout",
               description: "We craft responsive layouts with modern typography, crisp visual hierarchy, and intuitive user flows.",
-              imageSrc: "https://img.b2bpic.net/free-photo/calculator-with-coins-table_23-2147931175.jpg",
-              imageAlt: "Calculator with coins on table",
+              imageSrc: "photo://modern laptop displaying UI design layout on desk",
+              imageAlt: "Laptop with design mockups on table",
               button: {
                 text: "View services",
                 href: "#services"
@@ -148,7 +148,7 @@ export default function HomePage() {
             {
               title: "3. Build and launch",
               description: "Clean code development, SEO optimization, speed testing, and domain setup for immediate publishing.",
-              imageSrc: "https://img.b2bpic.net/free-photo/laptop-wooden-table_53876-20635.jpg",
+              imageSrc: "photo://clean laptop workspace on wooden table",
               imageAlt: "Laptop on a wooden table",
               button: {
                 text: "See pricing",

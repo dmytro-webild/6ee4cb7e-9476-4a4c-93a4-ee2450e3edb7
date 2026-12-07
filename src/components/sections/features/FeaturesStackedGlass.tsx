@@ -28,22 +28,22 @@ const DEFAULT_ITEMS: StackedGlassItem[] = [
   {
     title: "Mapped in a week",
     description: "Tell us how the work moves today. We write it down and plan what to fix first.",
-    imageSrc: "https://img.b2bpic.net/free-photo/hands-young-businessman-holding-pencil-drawing-sketch-table-white-modern-office-interior_176420-6545.jpg",
-    imageAlt: "Hands of young businessman holding pencil and drawing sketch at table. White modern office interior",
+    imageSrc: "photo://businessman drawing plan sketch on modern office table",
+    imageAlt: "Businessman holding pencil drawing sketch at table in modern office",
     button: { text: "Learn more", href: "#process" },
   },
   {
     title: "Built around your tools",
     description: "Your CRM, inbox, calendar and books finally share the same facts.",
-    imageSrc: "https://img.b2bpic.net/free-photo/two-female-colleagues-using-compass-making-plans-chart_23-2147955163.jpg",
-    imageAlt: "Two female colleagues using compass for making plans chart",
+    imageSrc: "photo://colleagues working together on project planning chart",
+    imageAlt: "Colleagues making plans chart together",
     button: { text: "Learn more", href: "#process" },
   },
   {
     title: "Run and looked after",
     description: "Everything keeps running, and we keep an eye on it so nothing quietly breaks.",
-    imageSrc: "https://img.b2bpic.net/free-photo/close-up-laptop-running-data-insights-empty-dark-office-late-night_482257-130090.jpg",
-    imageAlt: "Close up of laptop running data insights in empty dark office late at night",
+    imageSrc: "photo://laptop running data dashboard in modern office",
+    imageAlt: "Laptop running data insights in office",
     button: { text: "Learn more", href: "#process" },
   },
 ];

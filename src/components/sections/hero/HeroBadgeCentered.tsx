@@ -24,14 +24,14 @@ type HeroBadgeCenteredProps = {
 };
 
 const DEFAULT_IMAGES: HeroImage[] = [
-  { imageSrc: "https://img.b2bpic.net/free-photo/business-person-hand-holding-financial-statistics-displayed-t_1150-772.jpg", imageAlt: "Business person hand holding financial statistics displayed on t" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/debugging-software-programming-language-displayed-computer-display_482257-123007.jpg", imageAlt: "Debugging software programming language displayed on computer display" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/wood-desk-with-laptop-chair_23-2148267479.jpg", imageAlt: "Wood desk with laptop and chair" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/close-up-mature-unshaven-male-manager-glasses-shirt-sitting-office-working-laptop-computer_176420-7912.jpg", imageAlt: "Close up of mature unshaven male manager in glasses and shirt sitting in office, working on laptop computer" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/close-up-drafts-rulers_23-2147785544.jpg", imageAlt: "Close-up drafts and rulers" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/working-dark-room_1098-12825.jpg", imageAlt: "Working in dark room" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/digital-mixer-recording-studio-with-computer-recording-sounds-music_169016-3815.jpg", imageAlt: "Digital mixer in a recording Studio , with a computer for recording sounds and music." },
-  { imageSrc: "https://img.b2bpic.net/free-photo/programmers-questioning-source-cyber-attacks-system-security-coverage-software-technician-triangulates-hacker-location-by-updating-safety-script-codes-data-processor-sequencer_482257-40508.jpg", imageAlt: "Programmers questioning source of cyber attacks and system security coverage. Software technician triangulates hacker lo" },
+  { imageSrc: "photo://business financial statistics on desk", imageAlt: "Business person hand holding financial statistics displayed on desk" },
+  { imageSrc: "photo://code editor software on computer monitor", imageAlt: "Debugging software programming language displayed on computer display" },
+  { imageSrc: "photo://wooden desk with laptop and office chair", imageAlt: "Wood desk with laptop and chair" },
+  { imageSrc: "photo://developer working on laptop at office", imageAlt: "Close up of manager working on laptop computer" },
+  { imageSrc: "photo://design drafts and rulers on drawing table", imageAlt: "Close-up drafts and rulers" },
+  { imageSrc: "photo://developer coding in dark office room", imageAlt: "Working in dark room" },
+  { imageSrc: "photo://audio mixer recording studio equipment", imageAlt: "Digital mixer in a recording studio" },
+  { imageSrc: "photo://software technician working on computer", imageAlt: "Software technician working on system security" },
 ];
 
 const HeroBadgeCentered = ({

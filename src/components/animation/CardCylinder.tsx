@@ -36,10 +36,10 @@ interface CardCylinderProps {
 const MASK = "linear-gradient(to right, transparent 0%, black 15%, black 85%, transparent 100%)";
 
 const DEFAULT_ITEMS: CardCylinderItem[] = [
-  { src: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "Sample", title: "Design that ships", text: "Built for the long run" },
-  { src: "https://images.pexels.com/photos/10499488/pexels-photo-10499488.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "Sample", title: "Clear structure", text: "Built for the long run" },
-  { src: "https://images.pexels.com/photos/10923534/pexels-photo-10923534.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "Sample", title: "Quiet details", text: "Built for the long run" },
-  { src: "https://images.pexels.com/photos/11979193/pexels-photo-11979193.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "Sample", title: "Honest craft", text: "Built for the long run" },
+  { src: "photo://minimalist architecture desk setup", alt: "Sample", title: "Design that ships", text: "Built for the long run" },
+  { src: "photo://modern computer workstation office", alt: "Sample", title: "Clear structure", text: "Built for the long run" },
+  { src: "photo://minimalist clean web workspace", alt: "Sample", title: "Quiet details", text: "Built for the long run" },
+  { src: "photo://creative design team studio desk", alt: "Sample", title: "Honest craft", text: "Built for the long run" },
 ];
 
 const CardCylinder = ({
