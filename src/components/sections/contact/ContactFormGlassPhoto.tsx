@@ -33,8 +33,8 @@ const ContactFormGlassPhoto = ({
   primaryButton = { text: "Send message" },
   note = "We reply within one working day. Your details stay with us.",
   successText = "Thanks. We will be in touch within one working day.",
-  imageSrc = "photo://creative team working together on laptop at office desk",
-  imageAlt = "Team working together at office desk",
+  imageSrc,
+  imageAlt,
   className,
 }: ContactFormGlassPhotoProps) => {
   const id = useId();
@@ -48,11 +48,15 @@ const ContactFormGlassPhoto = ({
     setSent(true);
   };
 
+  const hasImage = Boolean(imageSrc);
+
   return (
     <section aria-label="Contact" className={cn("relative py-[var(--section-space)] text-foreground", className)}>
       <div className="mx-auto w-[var(--container)]">
-        <TwoToneSweepTitle title={title} muted={titleMuted} className="text-[length:var(--text-h1)] leading-[1.08] tracking-[var(--heading-tracking)] font-medium" />
-        <div className="mt-[clamp(2.5rem,4vw,4rem)] grid grid-cols-1 gap-4 lg:grid-cols-2">
+        <div className={cn("flex flex-col", hasImage ? "items-start" : "items-center text-center")}>
+          <TwoToneSweepTitle title={title} muted={titleMuted} className="text-[length:var(--text-h1)] leading-[1.08] tracking-[var(--heading-tracking)] font-medium" />
+        </div>
+        <div className={cn("mt-[clamp(2.5rem,4vw,4rem)]", hasImage ? "grid grid-cols-1 gap-4 lg:grid-cols-2" : "mx-auto max-w-2xl")}>
           <AppearOnScroll variant="fade" className="h-full">
             <form onSubmit={onSubmit} className="kit-card flex h-full flex-col gap-5 p-6 lg:p-8">
               <div className="grid grid-cols-1 gap-5 xl:grid-cols-2">
@@ -83,11 +87,13 @@ const ContactFormGlassPhoto = ({
               <p aria-live="polite" className="text-center text-balance text-[length:var(--text-small)] text-muted-foreground">{sent ? successText : note}</p>
             </form>
           </AppearOnScroll>
-          <AppearOnScroll variant="fade" delay={0.08} className="h-full">
-            <div className="relative aspect-[4/3] h-full w-full overflow-hidden rounded-[var(--radius-image)] lg:aspect-auto">
-              <Media src={imageSrc} alt={imageAlt} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full rounded-[var(--radius-image)] object-cover" />
-            </div>
-          </AppearOnScroll>
+          {hasImage && imageSrc && (
+            <AppearOnScroll variant="fade" delay={0.08} className="h-full">
+              <div className="relative aspect-[4/3] h-full w-full overflow-hidden rounded-[var(--radius-image)] lg:aspect-auto">
+                <Media src={imageSrc} alt={imageAlt} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full rounded-[var(--radius-image)] object-cover" />
+              </div>
+            </AppearOnScroll>
+          )}
         </div>
       </div>
     </section>
