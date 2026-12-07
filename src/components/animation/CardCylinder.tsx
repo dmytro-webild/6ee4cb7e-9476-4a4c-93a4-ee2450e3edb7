@@ -36,10 +36,10 @@ interface CardCylinderProps {
 const MASK = "linear-gradient(to right, transparent 0%, black 15%, black 85%, transparent 100%)";
 
 const DEFAULT_ITEMS: CardCylinderItem[] = [
-  { src: "photo://minimalist architecture desk setup", alt: "Sample", title: "Design that ships", text: "Built for the long run" },
-  { src: "photo://modern computer workstation office", alt: "Sample", title: "Clear structure", text: "Built for the long run" },
-  { src: "photo://minimalist clean web workspace", alt: "Sample", title: "Quiet details", text: "Built for the long run" },
-  { src: "photo://creative design team studio desk", alt: "Sample", title: "Honest craft", text: "Built for the long run" },
+  { src: "https://img.b2bpic.net/free-photo/glasses-desk-office_23-2147707774.jpg", alt: "Glasses on desk in office", title: "Design that ships", text: "Built for the long run" },
+  { src: "https://img.b2bpic.net/free-photo/laptop-clipboard-empty-office-desk_482257-121090.jpg", alt: "Laptop and clipboard on empty office desk", title: "Clear structure", text: "Built for the long run" },
+  { src: "https://img.b2bpic.net/free-photo/grey-laptop-with-white-stationery_23-2148190014.jpg", alt: "Grey laptop with white stationery", title: "Quiet details", text: "Built for the long run" },
+  { src: "https://img.b2bpic.net/free-photo/designer-desk-architectural-tools-notebook-working-place-concept_53876-123770.jpg", alt: "Designer Desk Architectural Tools Notebook Working Place Concept", title: "Honest craft", text: "Built for the long run" },
 ];
 
 const CardCylinder = ({
