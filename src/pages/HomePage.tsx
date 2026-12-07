@@ -264,8 +264,6 @@ export default function HomePage() {
           }}
           note="We reply within 24 hours. Your information stays safe with our team."
           successText="Thank you. We will reach out to start your discovery process today."
-          imageSrc="photo://creative team working together on laptop at office desk"
-          imageAlt="Creative team working together on website project"
         />
       </div>
     </>
