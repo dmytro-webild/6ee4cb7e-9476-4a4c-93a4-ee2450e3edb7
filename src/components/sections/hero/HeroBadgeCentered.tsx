@@ -24,14 +24,14 @@ type HeroBadgeCenteredProps = {
 };
 
 const DEFAULT_IMAGES: HeroImage[] = [
-  { imageSrc: "photo://business financial statistics on desk", imageAlt: "Business person hand holding financial statistics displayed on desk" },
-  { imageSrc: "photo://code editor software on computer monitor", imageAlt: "Debugging software programming language displayed on computer display" },
-  { imageSrc: "photo://wooden desk with laptop and office chair", imageAlt: "Wood desk with laptop and chair" },
-  { imageSrc: "photo://developer working on laptop at office", imageAlt: "Close up of manager working on laptop computer" },
-  { imageSrc: "photo://design drafts and rulers on drawing table", imageAlt: "Close-up drafts and rulers" },
-  { imageSrc: "photo://developer coding in dark office room", imageAlt: "Working in dark room" },
-  { imageSrc: "photo://audio mixer recording studio equipment", imageAlt: "Digital mixer in a recording studio" },
-  { imageSrc: "photo://software technician working on computer", imageAlt: "Software technician working on system security" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/worker-office-talking-with-manager-videocall_482257-126637.jpg", imageAlt: "Worker in office talking with manager during videocall" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/admin-server-hub-coding-ai-program-turning-text-prompt-into-photos_482257-118467.jpg", imageAlt: "Admin in server hub coding AI program turning text prompt into photos" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/laptop-with-blank-frame-wooden-table_23-2148036982.jpg", imageAlt: "Laptop with blank frame on wooden table" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/team-programmers-talking-about-algorithm-running-laptop-screen-pointing-source-code-while-sitting-desk-software-developers-collaborating-data-coding-group-project_482257-33548.jpg", imageAlt: "Team of programmers talking about algorithm running on laptop screen pointing at source code while sitting at desk. Soft" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/calculator-book-near-stationery_23-2147823691.jpg", imageAlt: "Calculator and book near stationery" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/serious-businessman-headset-using-laptop_74855-3069.jpg", imageAlt: "Serious businessman in headset using laptop" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/african-american-sound-designer-operates-control-desk-mixer-audio-software_482257-122258.jpg", imageAlt: "African american sound designer operates control desk mixer and audio software" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/data-center-teamworking-colleagues-use-node-tree-program_482257-126863.jpg", imageAlt: "Data center teamworking colleagues use node tree program" },
 ];
 
 const HeroBadgeCentered = ({
