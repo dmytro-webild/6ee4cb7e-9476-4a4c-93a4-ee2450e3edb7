@@ -2,7 +2,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { ArrowRight } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import TwoToneSweepTitle from "@/components/kit/TwoToneSweepTitle";
+import TypewriterText from "@/components/showcase/TypewriterText";
 import CardCylinder from "@/components/animation/CardCylinder";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
@@ -37,7 +37,6 @@ const DEFAULT_IMAGES: HeroImage[] = [
 const HeroBadgeCentered = ({
   badge = { label: "New", text: "Weekly reports for every client", href: "#" },
   title = "Your busywork, running on its own.",
-  titleMuted,
   description = "We build and run the systems behind growing teams, so the work between your tools gets done.",
   primaryButton = { text: "Book a call", href: "#contact" },
   secondaryButton = { text: "See how it works", href: "#process" },
@@ -75,13 +74,25 @@ const HeroBadgeCentered = ({
           </motion.a>
         )}
 
-        <TwoToneSweepTitle
-          tag="h1"
-          title={title}
-          muted={titleMuted}
-          delay={introDelay}
-          className="mt-5 w-full text-[length:var(--text-display)] font-medium leading-[1.08] tracking-[var(--heading-tracking)]"
-        />
+        {(() => {
+          const commaIndex = title.indexOf(",");
+          const beforeText = commaIndex !== -1 ? title.slice(0, commaIndex + 1) : title;
+          const initialWord = commaIndex !== -1 ? title.slice(commaIndex + 1).trim() : "built for growth";
+          const words = [initialWord, "built to convert", "built for your launch"];
+          return (
+            <motion.div {...fade(0.5)} className="mt-5 w-full">
+              <TypewriterText
+                as="h1"
+                before={beforeText}
+                words={words}
+                speed={14}
+                pause={1800}
+                className="text-[length:var(--text-display)] font-medium leading-[1.08] tracking-[var(--heading-tracking)] text-foreground text-center"
+                wordClassName="text-foreground"
+              />
+            </motion.div>
+          );
+        })()}
 
         {description && (
           <motion.p {...fade(1)} className="mt-5 max-w-[36rem] text-balance text-[length:var(--text-body-lg)] leading-relaxed text-foreground/85">
