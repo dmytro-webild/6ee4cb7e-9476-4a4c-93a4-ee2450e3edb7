@@ -41,36 +41,36 @@ export default function HomePage() {
           }}
           images={[
             {
-              imageSrc: "photo://laptop displaying data analytics dashboard on desk",
-              imageAlt: "laptop displaying data analytics dashboard"
+              imageSrc: "https://img.b2bpic.net/free-photo/economical-research_1098-15688.jpg",
+              imageAlt: "Economical research"
             },
             {
-              imageSrc: "photo://modern computer screen showing responsive web design layout",
-              imageAlt: "Responsive web desktop screen layout"
+              imageSrc: "https://img.b2bpic.net/free-photo/design-html-web-design-template-concept_53876-120438.jpg",
+              imageAlt: "Design HTML Web Design Template Concept"
             },
             {
-              imageSrc: "photo://computer and keyboard on a wooden table at night",
-              imageAlt: "Computer and keyboard on a wooden table at night top view"
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-beautiful-woman-desk_23-2148481601.jpg",
+              imageAlt: "Front view of beautiful woman at desk"
             },
             {
-              imageSrc: "photo://young professional holding smartphone at desk in home office",
-              imageAlt: "Young man holding smartphone in hands while making a pause in home office"
+              imageSrc: "https://img.b2bpic.net/free-photo/unrecognizable-elegant-woman-sitting-table-work-using-smartphone_1098-17778.jpg",
+              imageAlt: "Unrecognizable elegant woman sitting at table at work and using smartphone"
             },
             {
-              imageSrc: "photo://architectural workplace with 3d model and building layout on table",
-              imageAlt: "Empty architectural workplace with building model and 3d construction layout on table. Nobody in office with computer and tools used for urban development and architecture design."
+              imageSrc: "https://img.b2bpic.net/free-photo/business-notes-concept-with-wooden-blocks-pen-sage-color-table-high-angle-view_176474-10404.jpg",
+              imageAlt: "Business notes concept with wooden blocks, pen on sage color table high angle view."
             },
             {
-              imageSrc: "photo://man working late at night on desktop computer in modern office",
-              imageAlt: "Side view man working late at night"
+              imageSrc: "https://img.b2bpic.net/free-photo/virtual-love-handsome-cute-guy-suit-with-wine-distance-computer-date-looking-screen_140725-162534.jpg",
+              imageAlt: "Virtual love handsome cute guy in suit with wine on a distance computer date looking at screen"
             },
             {
-              imageSrc: "photo://creator in studio reviewing computer keyboard and digital audio gear",
-              imageAlt: "Man in studio reviewing gaming keyboard received from sponsoring brand"
+              imageSrc: "https://img.b2bpic.net/free-photo/smiling-man-talking-his-mobile-device_482257-92825.jpg",
+              imageAlt: "Smiling man talking on his mobile device"
             },
             {
-              imageSrc: "photo://software developer working with code terminal on computer screen",
-              imageAlt: "Software web developer coding html script with online cloud server and programming firewall security. Learning new user interface on terminal window with code language and application."
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-manager-using-laptop-supervising-team-server-hub_482257-89695.jpg",
+              imageAlt: "Portrait of smiling manager using laptop supervising team in server hub"
             }
           ]}
         />
@@ -85,8 +85,8 @@ export default function HomePage() {
             {
               title: "1. Discovery and vision",
               description: "We map your goals, audience, and functional requirements to define a high-converting digital blueprint.",
-              imageSrc: "photo://hands drawing website wireframe sketches in notebook on desk",
-              imageAlt: "Closeup of hands drawing banners badges in drawing book on wooden table",
+              imageSrc: "https://img.b2bpic.net/free-photo/tattooed-hand-drawing-art-work_53876-31701.jpg",
+              imageAlt: "Tattooed hand drawing art work",
               button: {
                 text: "View services",
                 href: "#product"
@@ -95,8 +95,8 @@ export default function HomePage() {
             {
               title: "2. Design and layout",
               description: "We craft responsive layouts with modern typography, crisp visual hierarchy, and intuitive user flows.",
-              imageSrc: "photo://business startup planning diagram and design strategy on desk",
-              imageAlt: "Startup Plan Business Goals Diagram",
+              imageSrc: "https://img.b2bpic.net/free-photo/calculator-with-coins-table_23-2147931175.jpg",
+              imageAlt: "Calculator with coins on table",
               button: {
                 text: "View services",
                 href: "#product"
@@ -105,8 +105,8 @@ export default function HomePage() {
             {
               title: "3. Build and launch",
               description: "Clean code development, SEO optimization, speed testing, and domain setup for immediate publishing.",
-              imageSrc: "photo://modern laptop on clean office desk displaying performance metrics",
-              imageAlt: "Laptop with a copy space display on empty desk next to performance metrics",
+              imageSrc: "https://img.b2bpic.net/free-photo/laptop-wooden-table_53876-20635.jpg",
+              imageAlt: "Laptop on a wooden table",
               button: {
                 text: "See pricing",
                 href: "#pricing"
@@ -126,15 +126,15 @@ export default function HomePage() {
               icon: Code2,
               title: "Web development",
               description: "Clean, fast-loading code built to perform across all modern web browsers.",
-              imageSrc: "photo://developer working on cloud servers and code on computer",
-              imageAlt: "Man safeguarding servers against viruses using mockup computer"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-focused-programer-writing-code-looking-multiple-computer-screens-displaying-programming-language-algorithm-software-developer-coding-while-colleagues-doing-teamwork-background_482257-43996.jpg",
+              imageAlt: "Portrait of focused programer writing code looking at multiple computer screens displaying programming language algorith"
             },
             {
               icon: Palette,
               title: "UI and UX design",
               description: "Intuitive site layouts tailored to match your brand style and identity.",
-              imageSrc: "photo://designer sitting at desk working on 3d digital software on monitor",
-              imageAlt: "Interior designer sitting at desk using 3D modeling software on computer"
+              imageSrc: "https://img.b2bpic.net/free-photo/scenery-designers-work_23-2149741797.jpg",
+              imageAlt: "Scenery designers at work"
             },
             {
               icon: Search,
