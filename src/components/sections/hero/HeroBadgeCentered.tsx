@@ -24,14 +24,14 @@ type HeroBadgeCenteredProps = {
 };
 
 const DEFAULT_IMAGES: HeroImage[] = [
-  { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-1.webp", imageAlt: "Product screen on a laptop" },
-  { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-3.webp", imageAlt: "Website page on a display" },
-  { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-4.webp", imageAlt: "App screens side by side" },
-  { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-7.webp", imageAlt: "Dashboard on a screen" },
-  { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-8.webp", imageAlt: "Product page in a browser" },
-  { imageSrc: "https://storage.googleapis.com/webild/default/templates/web-agency-2/projectnew1.webp", imageAlt: "Project screens on a desk" },
-  { imageSrc: "https://storage.googleapis.com/webild/default/templates/web-agency-2/projectnew2.webp", imageAlt: "Website layout in close up" },
-  { imageSrc: "https://storage.googleapis.com/webild/default/templates/web-agency-2/projectnew3.webp", imageAlt: "Brand pages on a screen" },
+  { imageSrc: "photo://laptop displaying data analytics dashboard on desk", imageAlt: "Product screen on a laptop" },
+  { imageSrc: "photo://modern computer screen showing responsive web design layout", imageAlt: "Website page on a display" },
+  { imageSrc: "photo://computer and keyboard on a wooden table at night", imageAlt: "App screens side by side" },
+  { imageSrc: "photo://young professional holding smartphone at desk in home office", imageAlt: "Dashboard on a screen" },
+  { imageSrc: "photo://architectural workplace with 3d model and building layout on table", imageAlt: "Product page in a browser" },
+  { imageSrc: "photo://man working late at night on desktop computer in modern office", imageAlt: "Project screens on a desk" },
+  { imageSrc: "photo://creator in studio reviewing computer keyboard and digital audio gear", imageAlt: "Website layout in close up" },
+  { imageSrc: "photo://software developer working with code terminal on computer screen", imageAlt: "Brand pages on a screen" },
 ];
 
 const HeroBadgeCentered = ({

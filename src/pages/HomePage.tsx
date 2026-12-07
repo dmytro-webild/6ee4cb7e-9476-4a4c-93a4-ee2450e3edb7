@@ -41,35 +41,35 @@ export default function HomePage() {
           }}
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/modern-equipped-computer-lab_23-2149241199.jpg",
+              imageSrc: "photo://laptop displaying data analytics dashboard on desk",
               imageAlt: "laptop displaying data analytics dashboard"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/authentic-small-youthful-marketing-agency_23-2150167443.jpg",
+              imageSrc: "photo://modern computer screen showing responsive web design layout",
               imageAlt: "Responsive web desktop screen layout"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/computer-keyboard-wooden-table-night-top-view_169016-50645.jpg",
+              imageSrc: "photo://computer and keyboard on a wooden table at night",
               imageAlt: "Computer and keyboard on a wooden table at night top view"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/young-man-holding-smartphone-hands-while-making-pause-home-office_158595-5712.jpg",
+              imageSrc: "photo://young professional holding smartphone at desk in home office",
               imageAlt: "Young man holding smartphone in hands while making a pause in home office"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/empty-architectural-workplace-with-building-model-3d-construction-layout-table-nobody-office-with-computer-tools-used-urban-development-architecture-design_482257-27896.jpg",
+              imageSrc: "photo://architectural workplace with 3d model and building layout on table",
               imageAlt: "Empty architectural workplace with building model and 3d construction layout on table. Nobody in office with computer and tools used for urban development and architecture design."
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-man-working-late-night_23-2150171084.jpg",
+              imageSrc: "photo://man working late at night on desktop computer in modern office",
               imageAlt: "Side view man working late at night"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/man-studio-reviewing-gaming-keyboard-received-from-sponsoring-brand_482257-124240.jpg",
+              imageSrc: "photo://creator in studio reviewing computer keyboard and digital audio gear",
               imageAlt: "Man in studio reviewing gaming keyboard received from sponsoring brand"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/software-web-developer-coding-html-script-with-online-cloud-server-programming-firewall-security-learning-new-user-interface-terminal-window-with-code-language-application_482257-48034.jpg",
+              imageSrc: "photo://software developer working with code terminal on computer screen",
               imageAlt: "Software web developer coding html script with online cloud server and programming firewall security. Learning new user interface on terminal window with code language and application."
             }
           ]}
@@ -85,7 +85,7 @@ export default function HomePage() {
             {
               title: "1. Discovery and vision",
               description: "We map your goals, audience, and functional requirements to define a high-converting digital blueprint.",
-              imageSrc: "https://img.b2bpic.net/free-photo/closeup-hands-drawing-banners-badges-drawing-book-wooden-table_53876-14480.jpg",
+              imageSrc: "photo://hands drawing website wireframe sketches in notebook on desk",
               imageAlt: "Closeup of hands drawing banners badges in drawing book on wooden table",
               button: {
                 text: "View services",
@@ -95,7 +95,7 @@ export default function HomePage() {
             {
               title: "2. Design and layout",
               description: "We craft responsive layouts with modern typography, crisp visual hierarchy, and intuitive user flows.",
-              imageSrc: "https://img.b2bpic.net/free-photo/startup-plan-business-goals-diagram_53876-124321.jpg",
+              imageSrc: "photo://business startup planning diagram and design strategy on desk",
               imageAlt: "Startup Plan Business Goals Diagram",
               button: {
                 text: "View services",
@@ -105,7 +105,7 @@ export default function HomePage() {
             {
               title: "3. Build and launch",
               description: "Clean code development, SEO optimization, speed testing, and domain setup for immediate publishing.",
-              imageSrc: "https://img.b2bpic.net/free-photo/laptop-with-copy-space-display-empty-desk-performance-metrics_482257-126532.jpg",
+              imageSrc: "photo://modern laptop on clean office desk displaying performance metrics",
               imageAlt: "Laptop with a copy space display on empty desk next to performance metrics",
               button: {
                 text: "See pricing",
@@ -126,35 +126,35 @@ export default function HomePage() {
               icon: Code2,
               title: "Web development",
               description: "Clean, fast-loading code built to perform across all modern web browsers.",
-              imageSrc: "https://img.b2bpic.net/free-photo/man-safeguarding-servers-against-viruses-using-mockup-computer_482257-123482.jpg",
+              imageSrc: "photo://developer working on cloud servers and code on computer",
               imageAlt: "Man safeguarding servers against viruses using mockup computer"
             },
             {
               icon: Palette,
               title: "UI and UX design",
               description: "Intuitive site layouts tailored to match your brand style and identity.",
-              imageSrc: "https://img.b2bpic.net/free-photo/interior-designer-sitting-desk-using-3d-modeling-software-computer_482257-118919.jpg",
+              imageSrc: "photo://designer sitting at desk working on 3d digital software on monitor",
               imageAlt: "Interior designer sitting at desk using 3D modeling software on computer"
             },
             {
               icon: Search,
               title: "SEO optimization",
               description: "Search-engine metadata setup helping local customers find your site quickly.",
-              imageSrc: "https://img.b2bpic.net/free-photo/hands-working-laptop-with-diagram-it_1163-2755.jpg",
+              imageSrc: "photo://hands working on laptop displaying analytics diagram",
               imageAlt: "Hands working on a laptop with a diagram on it"
             },
             {
               icon: Server,
               title: "Domain and hosting",
               description: "Connecting your custom domain address with fast and secure cloud hosting.",
-              imageSrc: "https://img.b2bpic.net/free-photo/data-center-admin-using-isolated-screen-laptop-automate-anomaly-detection-server-farm-worker_482257-136440.jpg",
+              imageSrc: "photo://data center administrator using laptop in server room",
               imageAlt: "Data center admin using isolated screen laptop to automate anomaly detection server farm worker"
             },
             {
               icon: Smartphone,
               title: "Mobile responsiveness",
               description: "Adaptive site layouts that display crisp typography on phones and tablets.",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-woman-with-smartphone-template-nature_23-2148192725.jpg",
+              imageSrc: "photo://person using smartphone with modern app interface outdoors",
               imageAlt: "Young woman with smartphone template in nature"
             }
           ]}
@@ -311,8 +311,8 @@ export default function HomePage() {
           }}
           note="We reply within 24 hours. Your information stays safe with our team."
           successText="Thank you. We will reach out to start your discovery process today."
-          imageSrc="https://img.b2bpic.net/free-photo/woman-holding-network-graphic-overlay-banner_53876-122478.jpg"
-          imageAlt="woman holding digital protection display"
+          imageSrc="photo://creative team working together on laptop at office desk"
+          imageAlt="Creative team working together on website project"
         />
       </div>
     </>
