@@ -41,36 +41,36 @@ export default function HomePage() {
           }}
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/economical-research_1098-15688.jpg",
-              imageAlt: "Economical research"
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-office-desk-with-growth-chart-laptop-device_23-2148780619.jpg",
+              imageAlt: "Top view of office desk with growth chart and laptop device"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/design-html-web-design-template-concept_53876-120438.jpg",
-              imageAlt: "Design HTML Web Design Template Concept"
+              imageSrc: "https://img.b2bpic.net/free-photo/architecture-plan-blueprint-layout-work-concept_53876-125433.jpg",
+              imageAlt: "Architecture Plan Blueprint Layout Work Concept"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-beautiful-woman-desk_23-2148481601.jpg",
-              imageAlt: "Front view of beautiful woman at desk"
+              imageSrc: "https://img.b2bpic.net/free-photo/fulllength-photo-business-woman-pink-jacket-jeans-working-with-ipad-her-office_197531-25746.jpg",
+              imageAlt: "Fulllength photo of business woman in pink jacket and jeans working with iPad in her office"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/unrecognizable-elegant-woman-sitting-table-work-using-smartphone_1098-17778.jpg",
-              imageAlt: "Unrecognizable elegant woman sitting at table at work and using smartphone"
+              imageSrc: "https://img.b2bpic.net/free-photo/view-woman-luffing-camera-with-phone_197531-33692.jpg",
+              imageAlt: "View of woman luffing at camera with phone"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/business-notes-concept-with-wooden-blocks-pen-sage-color-table-high-angle-view_176474-10404.jpg",
-              imageAlt: "Business notes concept with wooden blocks, pen on sage color table high angle view."
+              imageSrc: "https://img.b2bpic.net/free-photo/business-concept-with-copy-space-office-desk-table-with-pen-focus-analysis-chart-computer-notebook-cup-coffee-desk-vintage-tone-retro-filter-selective-focus_1418-578.jpg",
+              imageAlt: "Business concept with copy space. Office desk table with pen focus and analysis chart, computer, notebook, cup of coffee"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/virtual-love-handsome-cute-guy-suit-with-wine-distance-computer-date-looking-screen_140725-162534.jpg",
-              imageAlt: "Virtual love handsome cute guy in suit with wine on a distance computer date looking at screen"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-african-american-programer-online-cloud-computing-laptop-sitting-desk-with-multiple-screens-parsing-code-shoulder-view-app-developer-working-user-interface_482257-37333.jpg",
+              imageAlt: "Portrait of african american programer online cloud computing on laptop sitting at desk with multiple screens parsing co"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/smiling-man-talking-his-mobile-device_482257-92825.jpg",
-              imageAlt: "Smiling man talking on his mobile device"
+              imageSrc: "https://img.b2bpic.net/free-photo/man-with-black-jacket-talking-phone_23-2148401404.jpg",
+              imageAlt: "Man with black jacket talking on the phone"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-manager-using-laptop-supervising-team-server-hub_482257-89695.jpg",
-              imageAlt: "Portrait of smiling manager using laptop supervising team in server hub"
+              imageSrc: "https://img.b2bpic.net/free-photo/coworkers-office-checking-crosschecking-figures-tablet-laptop_482257-113925.jpg",
+              imageAlt: "Coworkers in office checking crosschecking figures on tablet and laptop"
             }
           ]}
         />
@@ -128,8 +128,8 @@ export default function HomePage() {
             {
               title: "1. Discovery and vision",
               description: "We map your goals, audience, and functional requirements to define a high-converting digital blueprint.",
-              imageSrc: "https://img.b2bpic.net/free-photo/tattooed-hand-drawing-art-work_53876-31701.jpg",
-              imageAlt: "Tattooed hand drawing art work",
+              imageSrc: "https://img.b2bpic.net/free-photo/student-focused-his-design_1098-334.jpg",
+              imageAlt: "Student focused on his design",
               button: {
                 text: "View services",
                 href: "#services"
@@ -138,8 +138,8 @@ export default function HomePage() {
             {
               title: "2. Design and layout",
               description: "We craft responsive layouts with modern typography, crisp visual hierarchy, and intuitive user flows.",
-              imageSrc: "https://img.b2bpic.net/free-photo/calculator-with-coins-table_23-2147931175.jpg",
-              imageAlt: "Calculator with coins on table",
+              imageSrc: "https://img.b2bpic.net/free-photo/modern-laptop-with-blank-white-screen-isolated-black-background-close-up_169016-60615.jpg",
+              imageAlt: "Modern laptop with blank white screen isolated on black background Close up",
               button: {
                 text: "View services",
                 href: "#services"
@@ -148,7 +148,7 @@ export default function HomePage() {
             {
               title: "3. Build and launch",
               description: "Clean code development, SEO optimization, speed testing, and domain setup for immediate publishing.",
-              imageSrc: "https://img.b2bpic.net/free-photo/laptop-wooden-table_53876-20635.jpg",
+              imageSrc: "photo://clean laptop workspace on wooden table",
               imageAlt: "Laptop on a wooden table",
               button: {
                 text: "See pricing",

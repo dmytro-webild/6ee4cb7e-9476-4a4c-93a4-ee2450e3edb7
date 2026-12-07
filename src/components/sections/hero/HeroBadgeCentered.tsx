@@ -24,14 +24,14 @@ type HeroBadgeCenteredProps = {
 };
 
 const DEFAULT_IMAGES: HeroImage[] = [
-  { imageSrc: "https://img.b2bpic.net/free-photo/business-person-hand-holding-financial-statistics-displayed-t_1150-772.jpg", imageAlt: "Business person hand holding financial statistics displayed on t" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/debugging-software-programming-language-displayed-computer-display_482257-123007.jpg", imageAlt: "Debugging software programming language displayed on computer display" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/wood-desk-with-laptop-chair_23-2148267479.jpg", imageAlt: "Wood desk with laptop and chair" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/close-up-mature-unshaven-male-manager-glasses-shirt-sitting-office-working-laptop-computer_176420-7912.jpg", imageAlt: "Close up of mature unshaven male manager in glasses and shirt sitting in office, working on laptop computer" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/close-up-drafts-rulers_23-2147785544.jpg", imageAlt: "Close-up drafts and rulers" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/working-dark-room_1098-12825.jpg", imageAlt: "Working in dark room" },
-  { imageSrc: "https://img.b2bpic.net/free-photo/digital-mixer-recording-studio-with-computer-recording-sounds-music_169016-3815.jpg", imageAlt: "Digital mixer in a recording Studio , with a computer for recording sounds and music." },
-  { imageSrc: "https://img.b2bpic.net/free-photo/programmers-questioning-source-cyber-attacks-system-security-coverage-software-technician-triangulates-hacker-location-by-updating-safety-script-codes-data-processor-sequencer_482257-40508.jpg", imageAlt: "Programmers questioning source of cyber attacks and system security coverage. Software technician triangulates hacker lo" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/worker-office-talking-with-manager-videocall_482257-126637.jpg", imageAlt: "Worker in office talking with manager during videocall" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/admin-server-hub-coding-ai-program-turning-text-prompt-into-photos_482257-118467.jpg", imageAlt: "Admin in server hub coding AI program turning text prompt into photos" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/laptop-with-blank-frame-wooden-table_23-2148036982.jpg", imageAlt: "Laptop with blank frame on wooden table" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/team-programmers-talking-about-algorithm-running-laptop-screen-pointing-source-code-while-sitting-desk-software-developers-collaborating-data-coding-group-project_482257-33548.jpg", imageAlt: "Team of programmers talking about algorithm running on laptop screen pointing at source code while sitting at desk. Soft" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/calculator-book-near-stationery_23-2147823691.jpg", imageAlt: "Calculator and book near stationery" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/serious-businessman-headset-using-laptop_74855-3069.jpg", imageAlt: "Serious businessman in headset using laptop" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/african-american-sound-designer-operates-control-desk-mixer-audio-software_482257-122258.jpg", imageAlt: "African american sound designer operates control desk mixer and audio software" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/data-center-teamworking-colleagues-use-node-tree-program_482257-126863.jpg", imageAlt: "Data center teamworking colleagues use node tree program" },
 ];
 
 const HeroBadgeCentered = ({

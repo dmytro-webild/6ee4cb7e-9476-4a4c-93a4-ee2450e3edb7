@@ -28,22 +28,22 @@ const DEFAULT_ITEMS: StackedGlassItem[] = [
   {
     title: "Mapped in a week",
     description: "Tell us how the work moves today. We write it down and plan what to fix first.",
-    imageSrc: "https://img.b2bpic.net/free-photo/hands-young-businessman-holding-pencil-drawing-sketch-table-white-modern-office-interior_176420-6545.jpg",
-    imageAlt: "Hands of young businessman holding pencil and drawing sketch at table. White modern office interior",
+    imageSrc: "https://img.b2bpic.net/free-photo/bearded-caucasian-man-looking-blue-print-office_23-2148187156.jpg",
+    imageAlt: "Bearded caucasian man looking at blue print in office",
     button: { text: "Learn more", href: "#process" },
   },
   {
     title: "Built around your tools",
     description: "Your CRM, inbox, calendar and books finally share the same facts.",
-    imageSrc: "https://img.b2bpic.net/free-photo/two-female-colleagues-using-compass-making-plans-chart_23-2147955163.jpg",
-    imageAlt: "Two female colleagues using compass for making plans chart",
+    imageSrc: "https://img.b2bpic.net/free-photo/employees-preparing-business-presentation_482257-124560.jpg",
+    imageAlt: "Employees preparing for business presentation",
     button: { text: "Learn more", href: "#process" },
   },
   {
     title: "Run and looked after",
     description: "Everything keeps running, and we keep an eye on it so nothing quietly breaks.",
-    imageSrc: "https://img.b2bpic.net/free-photo/close-up-laptop-running-data-insights-empty-dark-office-late-night_482257-130090.jpg",
-    imageAlt: "Close up of laptop running data insights in empty dark office late at night",
+    imageSrc: "https://img.b2bpic.net/free-photo/people-working-laptop-meeting_53876-64855.jpg",
+    imageAlt: "People working on a laptop in a meeting",
     button: { text: "Learn more", href: "#process" },
   },
 ];
