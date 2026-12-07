@@ -21,7 +21,6 @@ type PricingHairlineCardsProps = {
 const DEFAULT_ITEMS: Plan[] = [
   { title: "Starter", price: "€900", unit: "per month", description: "For small teams with one process to hand over.", features: ["One workflow built and run", "Up to 2,000 runs a month", "Core app connections", "Weekly run report", "Email support"] },
   { title: "Growth", price: "€2,400", unit: "per month", description: "For teams with work spread across many tools.", features: ["Up to five workflows", "Unlimited runs", "Custom app connections", "Approvals and branching", "A named engineer"] },
-  { title: "Scale", price: "€5,800", unit: "per month", description: "For companies running operations on automation.", features: ["Everything in Growth", "New workflows every month", "Shared team workspace", "Role based access", "Same day support"] },
 ];
 
 const PricingHairlineCards = ({

@@ -190,17 +190,6 @@ export default function HomePage() {
                 "Domain mapping and hosting setup",
                 "Final quality check testing"
               ]
-            },
-            {
-              title: "Scale",
-              price: "$1999",
-              unit: "one-time",
-              description: "Custom builds for established companies.",
-              features: [
-                "Custom layout blueprints",
-                "Advanced SEO optimization",
-                "Guided launch walkthrough"
-              ]
             }
           ]}
         />
