@@ -41,36 +41,36 @@ export default function HomePage() {
           }}
           images={[
             {
-              imageSrc: "photo://financial chart research on desk",
-              imageAlt: "Economical research"
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-office-desk-with-growth-chart-laptop-device_23-2148780619.jpg",
+              imageAlt: "Top view of office desk with growth chart and laptop device"
             },
             {
-              imageSrc: "photo://web design wireframe template on laptop screen",
-              imageAlt: "Design HTML Web Design Template Concept"
+              imageSrc: "https://img.b2bpic.net/free-photo/architecture-plan-blueprint-layout-work-concept_53876-125433.jpg",
+              imageAlt: "Architecture Plan Blueprint Layout Work Concept"
             },
             {
-              imageSrc: "photo://professional woman working at office desk",
-              imageAlt: "Front view of beautiful woman at desk"
+              imageSrc: "https://img.b2bpic.net/free-photo/fulllength-photo-business-woman-pink-jacket-jeans-working-with-ipad-her-office_197531-25746.jpg",
+              imageAlt: "Fulllength photo of business woman in pink jacket and jeans working with iPad in her office"
             },
             {
-              imageSrc: "photo://business woman using smartphone at work",
-              imageAlt: "Unrecognizable elegant woman sitting at table at work and using smartphone"
+              imageSrc: "https://img.b2bpic.net/free-photo/view-woman-luffing-camera-with-phone_197531-33692.jpg",
+              imageAlt: "View of woman luffing at camera with phone"
             },
             {
-              imageSrc: "photo://business workspace with notebook and pen",
-              imageAlt: "Business notes concept with wooden blocks, pen on sage color table high angle view."
+              imageSrc: "https://img.b2bpic.net/free-photo/business-concept-with-copy-space-office-desk-table-with-pen-focus-analysis-chart-computer-notebook-cup-coffee-desk-vintage-tone-retro-filter-selective-focus_1418-578.jpg",
+              imageAlt: "Business concept with copy space. Office desk table with pen focus and analysis chart, computer, notebook, cup of coffee"
             },
             {
-              imageSrc: "photo://developer working on computer screen",
-              imageAlt: "Virtual love handsome cute guy in suit with wine on a distance computer date looking at screen"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-african-american-programer-online-cloud-computing-laptop-sitting-desk-with-multiple-screens-parsing-code-shoulder-view-app-developer-working-user-interface_482257-37333.jpg",
+              imageAlt: "Portrait of african american programer online cloud computing on laptop sitting at desk with multiple screens parsing co"
             },
             {
-              imageSrc: "photo://smiling businessman taking call at desk",
-              imageAlt: "Smiling man talking on his mobile device"
+              imageSrc: "https://img.b2bpic.net/free-photo/man-with-black-jacket-talking-phone_23-2148401404.jpg",
+              imageAlt: "Man with black jacket talking on the phone"
             },
             {
-              imageSrc: "photo://tech team manager with laptop in office",
-              imageAlt: "Portrait of smiling manager using laptop supervising team in server hub"
+              imageSrc: "https://img.b2bpic.net/free-photo/coworkers-office-checking-crosschecking-figures-tablet-laptop_482257-113925.jpg",
+              imageAlt: "Coworkers in office checking crosschecking figures on tablet and laptop"
             }
           ]}
         />
@@ -128,8 +128,8 @@ export default function HomePage() {
             {
               title: "1. Discovery and vision",
               description: "We map your goals, audience, and functional requirements to define a high-converting digital blueprint.",
-              imageSrc: "photo://designer drawing web design wireframe blueprint",
-              imageAlt: "Designer drawing layout blueprint",
+              imageSrc: "https://img.b2bpic.net/free-photo/student-focused-his-design_1098-334.jpg",
+              imageAlt: "Student focused on his design",
               button: {
                 text: "View services",
                 href: "#services"
@@ -138,8 +138,8 @@ export default function HomePage() {
             {
               title: "2. Design and layout",
               description: "We craft responsive layouts with modern typography, crisp visual hierarchy, and intuitive user flows.",
-              imageSrc: "photo://modern laptop displaying UI design layout on desk",
-              imageAlt: "Laptop with design mockups on table",
+              imageSrc: "https://img.b2bpic.net/free-photo/modern-laptop-with-blank-white-screen-isolated-black-background-close-up_169016-60615.jpg",
+              imageAlt: "Modern laptop with blank white screen isolated on black background Close up",
               button: {
                 text: "View services",
                 href: "#services"
