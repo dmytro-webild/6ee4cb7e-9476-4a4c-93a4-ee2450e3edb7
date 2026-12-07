@@ -33,8 +33,8 @@ const ContactFormGlassPhoto = ({
   primaryButton = { text: "Send message" },
   note = "We reply within one working day. Your details stay with us.",
   successText = "Thanks. We will be in touch within one working day.",
-  imageSrc = "https://images.pexels.com/photos/1029757/pexels-photo-1029757.jpeg?auto=compress&w=1200",
-  imageAlt = "",
+  imageSrc = "https://img.b2bpic.net/free-photo/smiley-people-teaming-up-work_23-2148816834.jpg",
+  imageAlt = "Smiley people teaming up at work",
   className,
 }: ContactFormGlassPhotoProps) => {
   const id = useId();
