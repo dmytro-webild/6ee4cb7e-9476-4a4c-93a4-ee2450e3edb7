@@ -28,22 +28,22 @@ const DEFAULT_ITEMS: StackedGlassItem[] = [
   {
     title: "Mapped in a week",
     description: "Tell us how the work moves today. We write it down and plan what to fix first.",
-    imageSrc: "photo://businessman drawing plan sketch on modern office table",
-    imageAlt: "Businessman holding pencil drawing sketch at table in modern office",
+    imageSrc: "https://img.b2bpic.net/free-photo/bearded-caucasian-man-looking-blue-print-office_23-2148187156.jpg",
+    imageAlt: "Bearded caucasian man looking at blue print in office",
     button: { text: "Learn more", href: "#process" },
   },
   {
     title: "Built around your tools",
     description: "Your CRM, inbox, calendar and books finally share the same facts.",
-    imageSrc: "photo://colleagues working together on project planning chart",
-    imageAlt: "Colleagues making plans chart together",
+    imageSrc: "https://img.b2bpic.net/free-photo/employees-preparing-business-presentation_482257-124560.jpg",
+    imageAlt: "Employees preparing for business presentation",
     button: { text: "Learn more", href: "#process" },
   },
   {
     title: "Run and looked after",
     description: "Everything keeps running, and we keep an eye on it so nothing quietly breaks.",
-    imageSrc: "photo://laptop running data dashboard in modern office",
-    imageAlt: "Laptop running data insights in office",
+    imageSrc: "https://img.b2bpic.net/free-photo/people-working-laptop-meeting_53876-64855.jpg",
+    imageAlt: "People working on a laptop in a meeting",
     button: { text: "Learn more", href: "#process" },
   },
 ];
