@@ -10,7 +10,7 @@ const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 type StackedGlassItem = {
   title: string;
   description: string;
-  imageSrc: string;
+  imageSrc?: string;
   imageAlt?: string;
   button?: { text: string; href: string };
 };
@@ -64,16 +64,22 @@ const StackedCard = ({ item, index, total, progress }: CardProps) => {
   const rotateX = useTransform(progress, [start, Math.min(start + segment, 1)], [0, behind ? TILT : 0]);
   const dim = useTransform(progress, [start, 1], [0, Math.min(behind * 0.16, 0.5)]);
   const still = reduce || !behind;
+  const hasImage = Boolean(item.imageSrc);
 
   return (
     <li className="sticky [perspective:1600px]" style={{ top: `calc(clamp(4.5rem, 10svh, 7rem) + ${index * PEEK}px)` }}>
       <motion.article
         style={still ? undefined : { scale, rotateX }}
-        className="kit-card relative grid w-full origin-top grid-cols-1 gap-4 p-4 will-change-transform lg:h-[min(72svh,38rem)] lg:grid-cols-[1.15fr_1fr] lg:gap-6 lg:p-6"
+        className={cn(
+          "kit-card relative grid w-full origin-top grid-cols-1 gap-4 p-4 will-change-transform lg:gap-6 lg:p-6",
+          hasImage ? "lg:h-[min(72svh,38rem)] lg:grid-cols-[1.15fr_1fr]" : "lg:grid-cols-1 lg:p-8"
+        )}
       >
-        <div className="kit-card relative aspect-[16/10] overflow-hidden rounded-[var(--radius-image)] lg:aspect-auto lg:h-full">
-          <Media src={item.imageSrc} alt={item.imageAlt ?? ""} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
-        </div>
+        {hasImage && item.imageSrc && (
+          <div className="kit-card relative aspect-[16/10] overflow-hidden rounded-[var(--radius-image)] lg:aspect-auto lg:h-full">
+            <Media src={item.imageSrc} alt={item.imageAlt ?? ""} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
+          </div>
+        )}
         <div className="flex min-w-0 flex-col justify-between gap-6 p-2 lg:p-4">
           <p aria-hidden="true" className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-accent">
             {String(index + 1).padStart(2, "0")} / {String(total).padStart(2, "0")}

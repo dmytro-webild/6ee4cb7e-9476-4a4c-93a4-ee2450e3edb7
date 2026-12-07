@@ -94,8 +94,6 @@ export default function HomePage() {
             {
               title: "1. Discovery and vision",
               description: "We map your goals, audience, and functional requirements to define a high-converting digital blueprint.",
-              imageSrc: "https://img.b2bpic.net/free-photo/student-focused-his-design_1098-334.jpg",
-              imageAlt: "Student focused on his design",
               button: {
                 text: "View services",
                 href: "#services"
@@ -104,8 +102,6 @@ export default function HomePage() {
             {
               title: "2. Design and layout",
               description: "We craft responsive layouts with modern typography, crisp visual hierarchy, and intuitive user flows.",
-              imageSrc: "https://img.b2bpic.net/free-photo/modern-laptop-with-blank-white-screen-isolated-black-background-close-up_169016-60615.jpg",
-              imageAlt: "Modern laptop with blank white screen isolated on black background Close up",
               button: {
                 text: "View services",
                 href: "#services"
@@ -114,8 +110,6 @@ export default function HomePage() {
             {
               title: "3. Build and launch",
               description: "Clean code development, SEO optimization, speed testing, and domain setup for immediate publishing.",
-              imageSrc: "photo://clean laptop workspace on wooden table",
-              imageAlt: "Laptop on a wooden table",
               button: {
                 text: "See pricing",
                 href: "#pricing"
