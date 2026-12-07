@@ -39,40 +39,6 @@ export default function HomePage() {
             text: "See process",
             href: "#services"
           }}
-          images={[
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-office-desk-with-growth-chart-laptop-device_23-2148780619.jpg",
-              imageAlt: "Top view of office desk with growth chart and laptop device"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/architecture-plan-blueprint-layout-work-concept_53876-125433.jpg",
-              imageAlt: "Architecture Plan Blueprint Layout Work Concept"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/fulllength-photo-business-woman-pink-jacket-jeans-working-with-ipad-her-office_197531-25746.jpg",
-              imageAlt: "Fulllength photo of business woman in pink jacket and jeans working with iPad in her office"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/view-woman-luffing-camera-with-phone_197531-33692.jpg",
-              imageAlt: "View of woman luffing at camera with phone"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/business-concept-with-copy-space-office-desk-table-with-pen-focus-analysis-chart-computer-notebook-cup-coffee-desk-vintage-tone-retro-filter-selective-focus_1418-578.jpg",
-              imageAlt: "Business concept with copy space. Office desk table with pen focus and analysis chart, computer, notebook, cup of coffee"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-african-american-programer-online-cloud-computing-laptop-sitting-desk-with-multiple-screens-parsing-code-shoulder-view-app-developer-working-user-interface_482257-37333.jpg",
-              imageAlt: "Portrait of african american programer online cloud computing on laptop sitting at desk with multiple screens parsing co"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/man-with-black-jacket-talking-phone_23-2148401404.jpg",
-              imageAlt: "Man with black jacket talking on the phone"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/coworkers-office-checking-crosschecking-figures-tablet-laptop_482257-113925.jpg",
-              imageAlt: "Coworkers in office checking crosschecking figures on tablet and laptop"
-            }
-          ]}
         />
       </div>
 
