@@ -16,7 +16,7 @@ export default function Layout() {
               href: "#services"
             },
             {
-              name: "Use cases",
+              name: "Step by step",
               href: "#product"
             },
             {
@@ -51,7 +51,7 @@ export default function Layout() {
                   href: "#services"
                 },
                 {
-                  label: "Use cases",
+                  label: "Step by step",
                   href: "#product"
                 },
                 {
