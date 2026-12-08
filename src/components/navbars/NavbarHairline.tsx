@@ -27,7 +27,7 @@ type NavbarHairlineProps = {
 
 const DEFAULT_ITEMS: NavItem[] = [
   { name: "Features", href: "#features" },
-  { name: "Use cases", href: "#product" },
+  { name: "Step by step", href: "#product" },
   { name: "Pricing", href: "#pricing" },
   { name: "FAQ", href: "#faq" },
 ];
