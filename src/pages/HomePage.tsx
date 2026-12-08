@@ -88,7 +88,7 @@ export default function HomePage() {
       <div id="product" data-webild-section="FeaturesStackedGlass" data-webild-section-id="FeaturesStackedGlass-1" data-section="product" data-scene>
         <FeaturesStackedGlass
           tag="How we build"
-          title="Five steps from discovery"
+          title="Three steps from discovery to launching"
           items={[
             {
               title: "1. Discovery and vision",
