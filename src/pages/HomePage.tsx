@@ -89,7 +89,6 @@ export default function HomePage() {
         <FeaturesStackedGlass
           tag="How we build"
           title="Five steps from discovery"
-          titleMuted="to swift deployment."
           items={[
             {
               title: "1. Discovery and vision",
