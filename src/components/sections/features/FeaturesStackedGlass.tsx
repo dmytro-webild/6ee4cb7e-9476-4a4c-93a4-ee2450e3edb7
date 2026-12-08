@@ -103,7 +103,7 @@ const StackedCard = ({ item, index, total, progress }: CardProps) => {
 const FeaturesStackedGlass = ({
   tag = "What we do",
   title = "Three ways we take",
-  titleMuted = "work off your plate.",
+  titleMuted,
   items = DEFAULT_ITEMS,
   ariaLabel,
   className,
