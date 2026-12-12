@@ -14,6 +14,7 @@ type TypewriterTextProps = {
   type?: "natural" | "linear";
   pause?: number;
   as?: "h1" | "h2" | "h3" | "p";
+  autoRotate?: boolean;
   className?: string;
   wordClassName?: string;
 };
@@ -30,16 +31,28 @@ const charDelay = (char: string, base: number, natural: boolean) => {
   return Math.max(10, delay);
 };
 
-const TypewriterText = ({ before, words, after, speed = 15, type = "natural", pause = 1600, as: Tag = "h2", className, wordClassName }: TypewriterTextProps) => {
+const TypewriterText = ({
+  before,
+  words,
+  after,
+  speed = 15,
+  type = "natural",
+  pause = 1600,
+  as: Tag = "h2",
+  autoRotate = true,
+  className,
+  wordClassName,
+}: TypewriterTextProps) => {
   const slotRef = useRef<HTMLElement>(null);
   const innerRef = useRef<HTMLElement>(null);
   const cursorRef = useRef<HTMLSpanElement>(null);
-  const [text, setText] = useState(() => (reducedMotion() ? (words[0] ?? "") : ""));
-  const [typing, setTyping] = useState(() => !reducedMotion());
+  const shouldAnimate = autoRotate && !reducedMotion();
+  const [text, setText] = useState(() => (!shouldAnimate ? (words[0] ?? "") : ""));
+  const [typing, setTyping] = useState(() => shouldAnimate);
 
   useEffect(() => {
     const slot = slotRef.current;
-    if (!slot || !words.length || reducedMotion()) return;
+    if (!slot || !words.length || !shouldAnimate) return;
     const base = 1000 / Math.max(speed, 1);
     let timer = 0;
     let wordIndex = 0;
@@ -88,7 +101,7 @@ const TypewriterText = ({ before, words, after, speed = 15, type = "natural", pa
       observer.disconnect();
       window.clearTimeout(timer);
     };
-  }, [words, speed, type, pause]);
+  }, [words, speed, type, pause, shouldAnimate]);
 
   useLayoutEffect(() => {
     const slot = slotRef.current;
@@ -105,23 +118,44 @@ const TypewriterText = ({ before, words, after, speed = 15, type = "natural", pa
     return () => blink?.cancel();
   }, [typing]);
 
+  const placeholderWords = words.length ? words : [""];
+
   return (
     <Tag
       aria-label={[before, words[0], after].filter(Boolean).join(" ")}
-      className={cn("leading-[1.05] tracking-[-0.02em] [font-family:var(--font-heading)] [font-weight:var(--heading-weight,400)]", className)}
+      className={cn("relative leading-[1.05] tracking-[-0.02em] [font-family:var(--font-heading)] [font-weight:var(--heading-weight,400)]", className)}
     >
-      {before && `${before} `}
-      <em
-        ref={slotRef}
-        aria-hidden="true"
-        className={cn("inline-block whitespace-nowrap text-left not-italic transition-[width] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none", wordClassName)}
-      >
-        <em ref={innerRef} className="inline-block pr-[0.125em] not-italic">
-          {text}
-          <span ref={cursorRef} className="ml-[0.0625em] inline-block h-[0.825em] w-[0.0625em] bg-current align-[-0.05em]" />
+      {/* Height lock placeholder grid: forces Tag to always take the maximum height required by any word */}
+      <span className="grid invisible select-none pointer-events-none" aria-hidden="true">
+        {placeholderWords.map((w, idx) => (
+          <span key={idx} className="[grid-area:1/1]">
+            {before && `${before} `}
+            <em className={cn("inline-block whitespace-nowrap not-italic", wordClassName)}>
+              <em className="inline-block pr-[0.125em] not-italic">
+                {w}
+                <span className="ml-[0.0625em] inline-block h-[0.825em] w-[0.0625em] bg-transparent align-[-0.05em]" />
+              </em>
+            </em>
+            {after && ` ${after}`}
+          </span>
+        ))}
+      </span>
+
+      {/* Active visible text overlay positioned exactly inside reserved area */}
+      <span className="absolute inset-0">
+        {before && `${before} `}
+        <em
+          ref={slotRef}
+          aria-hidden="true"
+          className={cn("inline-block whitespace-nowrap text-left not-italic transition-[width] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none", wordClassName)}
+        >
+          <em ref={innerRef} className="inline-block pr-[0.125em] not-italic">
+            {text}
+            <span ref={cursorRef} className="ml-[0.0625em] inline-block h-[0.825em] w-[0.0625em] bg-current align-[-0.05em]" />
+          </em>
         </em>
-      </em>
-      {after && ` ${after}`}
+        {after && ` ${after}`}
+      </span>
     </Tag>
   );
 };
